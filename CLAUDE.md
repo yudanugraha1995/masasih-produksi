@@ -1,6 +1,6 @@
 # Produksi MASA SIH: aturan tetap
 
-- **PEMBAGIAN TTS (user 22 Nov, PALING ATAS):** ElevenLabs (Senandika) HANYA untuk video REGULER slot pagi s.d. malam (WITA 08/10/12/14/16/18/20/22). Di luar itu (video tambahan slot malam 00/02/04/06 WITA, format masalah berantai, sampel, transkrip referensi, dll) JANGAN sentuh ElevenLabs: pakai Speechify Laras (`kit/sp_gaya.py`, timing dari speech marks). Transkrip non-reguler: jangan pakai ElevenLabs, tanya user dulu.
+- **SUARA DARI USER (user 8 Des, PALING ATAS, menggantikan pembagian TTS lama):** JANGAN pakai ElevenLabs (TTS maupun transkrip). Alurnya: Claude bikin naskah (bisa digabung jadi satu naskah panjang, tiap judul diawali "Woyyy!!"), user generate suaranya sendiri dan kirim file audio gabungan, Claude potong per judul pakai `kit/cut40.py` (transkrip Gemini flash-lite + deteksi "Woyyy"), lalu render, upload Cloudinary, dan jadwalkan. Format masalah berantai tetap Speechify Laras kalau diminta.
 
 Bahasa ke user: Indonesia santai. User tidak mau menekan Allow dan tidak bisa standby, jadi semuanya harus otomatis.
 
