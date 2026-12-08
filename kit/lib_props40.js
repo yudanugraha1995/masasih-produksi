@@ -51,11 +51,14 @@ function _toHex(a){return '#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).t
 function _mix(h,w,to=[255,255,255]){const a=_hx(h);return _toHex(a.map((v,i)=>v*(1-w)+to[i]*w));}
 function _lum(h){const a=_hx(h);return (0.299*a[0]+0.587*a[1]+0.114*a[2])/255;}
 let _bgN=0;
+function _hsl(h){let [r,g,b]=_hx(h).map(v=>v/255);const mx=Math.max(r,g,b),mn=Math.min(r,g,b);let H=0,S=0,L=(mx+mn)/2;if(mx!==mn){const d=mx-mn;S=L>0.5?d/(2-mx-mn):d/(mx+mn);H=mx===r?((g-b)/d+(g<b?6:0)):mx===g?((b-r)/d+2):((r-g)/d+4);H*=60;}return [H,S,L];}
+function _hslHex(H,S,L){H=((H%360)+360)%360;const C=(1-Math.abs(2*L-1))*S,X=C*(1-Math.abs((H/60)%2-1)),m=L-C/2;let rgb=H<60?[C,X,0]:H<120?[X,C,0]:H<180?[0,C,X]:H<240?[0,X,C]:H<300?[X,0,C]:[C,0,X];return _toHex(rgb.map(v=>(v+m)*255));}
 bgGlow=function(col,glow,op=.5,cx=960,cy=900){
- const base=_lum(col)<0.55?_mix(col,0.68):col, top=_mix(base,0.55), bot=_mix(base,0.05,[0,0,0]);
- const gl=_lum(glow)<0.7?_mix(glow,0.55):glow, id='bgG'+(_bgN++%9999);
+ let [H,S]=_hsl(col);if(S<0.12)H=(_bgN*67)%360;
+ const top=_hslHex(H-18,0.85,0.86), base=_hslHex(H,0.80,0.74), bot=_hslHex(H+22,0.75,0.62);
+ const gl=_hslHex(_hsl(glow)[0],0.9,0.8), id='bgG'+(_bgN++%9999);
  let s=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="0.55" stop-color="${base}"/><stop offset="1" stop-color="${bot}"/></linearGradient></defs><rect width="1920" height="1920" fill="url(#${id})"/>`;
- s+=`<circle cx="${cx}" cy="${cy}" r="640" fill="#FFFFFF" opacity=".55" filter="url(#glowf)"/><circle cx="${cx}" cy="${cy}" r="420" fill="${gl}" opacity=".25" filter="url(#glowf)"/>`;
+ s+=`<circle cx="${cx}" cy="${cy}" r="640" fill="#FFFFFF" opacity=".5" filter="url(#glowf)"/><circle cx="${cx}" cy="${cy}" r="420" fill="${gl}" opacity=".3" filter="url(#glowf)"/>`;
  const T=(typeof window!=='undefined'&&window.__t)||0;
  for(let i=0;i<10;i++){const yy=((T*(18+rnd(i)*22)+rnd(i+3)*1900)%2000);s+=`<circle cx="${fmt(420+rnd(i+7)*1080+Math.sin(T*0.6+i)*30)}" cy="${fmt(1950-yy)}" r="${fmt(26+rnd(i+11)*50)}" fill="#FFFFFF" opacity=".28"/>`;}
  return s;};
