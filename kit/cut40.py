@@ -31,13 +31,13 @@ def align(seg_db,thr,txt,anch=None):
     """Kunci awal tiap kalimat ke onset bicara setelah jeda nyata, lalu sebar kata dalam kalimat ke frame bersuara."""
     v=seg_db>thr;n=len(v);fr=H/SR
     # onset kandidat: frame bersuara pertama setelah jeda >=0.16s
-    on=[];k=0
+    on=[];k=0;PL={}
     first=int(np.argmax(v)) if v.any() else 0
     while k<n:
         if not v[k]:
             j=k
             while j<n and not v[j]: j+=1
-            if (j-k)*fr>=0.16 and j<n: on.append(j)
+            if (j-k)*fr>=0.16 and j<n: on.append(j);PL[j]=(j-k)*fr
             k=j
         else: k+=1
     # kalimat
@@ -73,8 +73,8 @@ def align(seg_db,thr,txt,anch=None):
     if anch:
         bounds={0:first}
         for wi,T in anch:
-            cand=[c for c in on if T-0.2<=c*fr<=T+1.3]
-            bounds[wi]=min(cand,key=lambda c:abs(c*fr-(T+0.5))) if cand else int((T+0.45)/fr)
+            cand=[c for c in on if T-0.15<=c*fr<=T+1.15]
+            bounds[wi]=max(cand,key=lambda c:PL.get(c,0)-0.25*abs(c*fr-(T+0.5))) if cand else int((T+0.45)/fr)
         si=0;idx=0;sst=[]
         for s_ in sent: sst.append(idx);idx+=len(s_)
         ks=sorted(bounds)

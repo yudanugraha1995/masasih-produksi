@@ -238,7 +238,7 @@ function drawThumb(){
   document.getElementById('world').innerHTML=DEFS.replace('SEED',7)+sceneLayer(S[i],tt,1)+`<rect width="${W}" height="${H}" fill="url(#vig)"/><rect width="${W}" height="${H}" filter="url(#grain)"/>`;
   document.getElementById('hud').innerHTML=DEFS.replace('SEED',7)+thumbTitle(THUMB.lines);
 }
-window.draw=function(t){
+window.draw=function(t){window.__t=t;
   if(typeof THUMB!=='undefined' && t<(window.THUMB_D||THUMB_DUR)){drawThumb();return;}
   // TMAP (opsional, untuk versi dubbing): [[detik audio baru, detik timeline scene asli], ...] -> scene ikut audio baru, subtitle pakai waktu asli
   const T0=t; if(typeof TMAP!=='undefined'){let k=0;while(k<TMAP.length-2&&t>=TMAP[k+1][0])k++;const [a0,b0]=TMAP[k],[a1,b1]=TMAP[k+1];t=b0+(b1-b0)*Math.min(1,Math.max(0,(t-a0)/(a1-a0)));}
