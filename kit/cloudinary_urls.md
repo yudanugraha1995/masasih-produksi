@@ -66,3 +66,4 @@
 - airpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705302/masasih/airpanas.mp4
 - airkelapa: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705305/masasih/airkelapa.mp4
 - tahilalat: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705307/masasih/tahilalat.mp4
+- bautangan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705601/masasih/bautangan.mp4
