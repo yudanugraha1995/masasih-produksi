@@ -66,7 +66,7 @@
 - airpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711061/masasih/airpanas.mp4
 - airkelapa: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796713059/masasih/airkelapa.mp4
 - tahilalat: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796714887/masasih/tahilalat.mp4
-- bautangan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705601/masasih/bautangan.mp4
+- bautangan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716335/masasih/bautangan.mp4
 - pisangmalam: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711063/masasih/pisangmalam.mp4
 - lantaidingin: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711065/masasih/lantaidingin.mp4
 - minummakan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711067/masasih/minummakan.mp4
@@ -92,3 +92,14 @@
 - bantalbisul: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796714881/masasih/bantalbisul.mp4
 - kuaci: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796714883/masasih/kuaci.mp4
 - lukakopi: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796714886/masasih/lukakopi.mp4
+- koran: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716338/masasih/koran.mp4
+- kucingmandul: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716340/masasih/kucingmandul.mp4
+- pisanggigi: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716342/masasih/pisanggigi.mp4
+- telurkampung: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716344/masasih/telurkampung.mp4
+- tidursore: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716346/masasih/tidursore.mp4
+- cukaapel: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716347/masasih/cukaapel.mp4
+- madu: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716349/masasih/madu.mp4
+- ngiler: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716351/masasih/ngiler.mp4
+- tempeasamurat: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716353/masasih/tempeasamurat.mp4
+- gigitesbatu: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716354/masasih/gigitesbatu.mp4
+- botolpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796716356/masasih/botolpanas.mp4

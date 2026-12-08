@@ -167,9 +167,90 @@
    "at": "2026-12-11T07:00:00.000Z",
    "replaced": "6b13efff71de279650ebc96e",
    "old_title": "Pernah Gak Sih Nangis Pas Nonton Film Sedih? 😭"
+  },
+  "bautangan": {
+   "new": "6b17b747c366ba4ede173b88",
+   "at": "2026-12-11T09:00:00.000Z",
+   "replaced": "6b13f01fc9ff63eaa2f2973f",
+   "old_title": "Pernah Gak Sih Ragu Udah Kunci Pintu Atau Belum? 🔑"
+  },
+  "pisanggigi": {
+   "new": "6b17b748c366ba4ede173b99",
+   "at": "2026-12-11T11:00:00.000Z",
+   "replaced": "6b13f03dc9ff63eaa2f2a08f",
+   "old_title": "Pernah Gak Sih Capek Padahal Seharian Cuma Rebahan? 🫠"
+  },
+  "cukaapel": {
+   "new": "6b17b748fe7e070b1af7c5e5",
+   "at": "2026-12-11T12:00:00.000Z",
+   "replaced": "6b14123371de279650f46b20",
+   "old_title": "Pernah Gak Sih Ngerasa Hari Senin Paling Berat? 😩"
+  },
+  "tempeasamurat": {
+   "new": "6b17b7491ed11cd105fe90a5",
+   "at": "2026-12-11T13:00:00.000Z",
+   "replaced": "6b13f05e71de279650ebe442",
+   "old_title": "Pernah Gak Sih Langsung Lupa Nama Orang Baru Kenalan? 🤝"
+  },
+  "koran": {
+   "new": "6b17b74a1ed11cd105fe9106",
+   "at": "2026-12-11T23:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "telurkampung": {
+   "new": "6b17b74a1ed11cd105fe9121",
+   "at": "2026-12-12T01:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "madu": {
+   "new": "6b17b74bc366ba4ede173c6d",
+   "at": "2026-12-12T03:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "gigitesbatu": {
+   "new": "6b17b74bc366ba4ede173c8a",
+   "at": "2026-12-12T04:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "kucingmandul": {
+   "new": "6b17b74bfe7e070b1af7c6bd",
+   "at": "2026-12-12T05:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "tidursore": {
+   "new": "6b17b74c1ed11cd105fe9180",
+   "at": "2026-12-12T07:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "ngiler": {
+   "new": "6b17b74cfe7e070b1af7c6ee",
+   "at": "2026-12-12T09:00:00.000Z",
+   "replaced": null,
+   "old_title": null
+  },
+  "botolpanas": {
+   "new": "6b17b74d1ed11cd105fe91c3",
+   "at": "2026-12-12T11:00:00.000Z",
+   "replaced": null,
+   "old_title": null
   }
  },
- "extra_used": [],
+ "extra_used": [
+  "2026-12-12T07:00:00+08:00",
+  "2026-12-12T09:00:00+08:00",
+  "2026-12-12T11:00:00+08:00",
+  "2026-12-12T12:00:00+08:00",
+  "2026-12-12T13:00:00+08:00",
+  "2026-12-12T15:00:00+08:00",
+  "2026-12-12T17:00:00+08:00",
+  "2026-12-12T19:00:00+08:00"
+ ],
  "free_slots": [
   "2026-12-08T05:00:00.000Z",
   "2026-12-08T07:00:00.000Z",
