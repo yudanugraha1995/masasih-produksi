@@ -63,7 +63,10 @@
 - cabai: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356890/masasih/cabai.mp4
 - pungutkucing: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356892/masasih/pungutkucing.mp4
 - jualesteh: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356895/masasih/jualesteh.mp4
-- airpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705302/masasih/airpanas.mp4
+- airpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711061/masasih/airpanas.mp4
 - airkelapa: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705305/masasih/airkelapa.mp4
 - tahilalat: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705307/masasih/tahilalat.mp4
 - bautangan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705601/masasih/bautangan.mp4
+- pisangmalam: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711063/masasih/pisangmalam.mp4
+- lantaidingin: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711065/masasih/lantaidingin.mp4
+- minummakan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711067/masasih/minummakan.mp4

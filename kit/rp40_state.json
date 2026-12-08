@@ -1,5 +1,30 @@
 {
- "done": {},
+ "done": {
+  "airpanas": {
+   "new": "6b17a29ec366ba4ede118fcc",
+   "at": "2026-12-08T12:00:00.000Z",
+   "replaced": "6b13fbc8c9ff63eaa2f5d0b6",
+   "old_title": "Pernah Gak Sih Kebangun Jam 3 Pagi Terus Susah Tidur Lagi? 🌙"
+  },
+  "pisangmalam": {
+   "new": "6b17a29f1ed11cd105f8eb80",
+   "at": "2026-12-08T13:00:00.000Z",
+   "replaced": "6b13eba7c9ff63eaa2f15613",
+   "old_title": "Pernah Gak Sih Ikut Ketawa Padahal Nggak Tahu Lucunya? 😂"
+  },
+  "lantaidingin": {
+   "new": "6b17a2a0fe7e070b1af21b2d",
+   "at": "2026-12-08T23:00:00.000Z",
+   "replaced": "6b13ebc3efbec5e49c64e2b0",
+   "old_title": "Pernah Gak Sih Tangan Dingin Pas Lagi Gugup? 🥶"
+  },
+  "minummakan": {
+   "new": "6b17a2a1c366ba4ede11902d",
+   "at": "2026-12-09T01:00:00.000Z",
+   "replaced": "6b13ecb5efbec5e49c652711",
+   "old_title": "Pernah Gak Sih Kesetrum Pas Pegang Gagang Pintu? ⚡"
+  }
+ },
  "extra_used": [],
  "free_slots": [
   "2026-12-08T05:00:00.000Z",
