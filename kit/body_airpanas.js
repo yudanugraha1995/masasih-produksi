@@ -1,4 +1,4 @@
-// ===== Mandi Air Panas Tiap Hari? Masa Sih Bikin Kulit Kering? (Style A, batch 40) ===== NEWFX B21FX
+// ===== Mandi Air Panas Tiap Hari? Masa Sih Bikin Kulit Kering? (Style A, batch 40) ===== NEWFX B21FX P40FX
 {const E=DUR+0.2;
 const bc=at('Masa sih')-0.1,b1=at('Katanya')-0.15,b2=at('Faktanya')-0.15,b3=at('Air hangat')-0.15,b4=at('Biar aman')-0.15,b5=at('Tapi plot')-0.15,b6=at('Kamu tim')-0.15;
 sHook({t0:0,t1:bc,key:'AIR PANAS?',keyAt:at('panas'),keySize:96,prop:t=>shower(t,1.15),ps:1.5,py:1080,bg:'#3A2A16',glow:'#F2A541',

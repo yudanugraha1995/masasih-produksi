@@ -31,10 +31,10 @@ function bacteriaSwarm(t,n,x,y,r,t0){let s='';for(let i=0;i<n;i++){const a=i*2.4
 const SLOT={C:[960,1150,1.4],T:[960,870,1],L:[830,880,1],R:[1090,880,1],BL:[830,1330,1],BR:[1090,1330,1],B:[960,1380,1]};
 const LBC={r:['#E5383B','#fff'],g:['#3BB273','#fff'],y:['#F2A541',OL],b:['#5B6C8F','#fff'],p:['#B47EDB','#fff']};
 const PAL=[['#14301F','#3BB273'],['#3B3A7A','#6E6CC4'],['#2A1F2B','#8E3B4F'],['#10263A','#5DB7EA']];
-function _items(t,it,t0=0){let s='';(it||[]).forEach(([w,fn,sl,sc,a])=>{const T=typeof w==='number'?w:at(w,a??t0);const p=SLOT[sl||'C'];s+=popAt(t,T,fn(t),p[0],p[1],p[2]*(sc||1));});return s;}
-function _labels(lb,t0){return (lb||[]).map(([w,txt,c],i,arr)=>{const T=typeof w==='number'?w:at(w,t0);const nx=arr[i+1];const u=nx?(typeof nx[0]==='number'?nx[0]:at(nx[0],t0)):null;const cc=LBC[c||'r'];return {at:T,txt,bg:cc[0],fill:cc[1],until:u,size:txt.length>24?V(44,50):undefined};});}
-function mkTrend(o){const E=DUR+0.2;const bc=at(o.cardAt||'Masa sih')-0.1;
- const ts=o.sec.map(s=>at(s.at,bc)-0.15),c0=at(o.cta.at,bc)-0.15;
+function _items(t,it,t0=0){let s='';(it||[]).forEach(([w,fn,sl,sc,a])=>{const T=typeof w==='number'?w:Math.max(t0+0.05,at(w,(a??t0)-0.8));const p=SLOT[sl||'C'];s+=popAt(t,T,fn(t),p[0],p[1],p[2]*(sc||1));});return s;}
+function _labels(lb,t0){return (lb||[]).map(([w,txt,c],i,arr)=>{const T=typeof w==='number'?w:Math.max(t0+0.05,at(w,t0-0.8));const nx=arr[i+1];const u=nx?(typeof nx[0]==='number'?nx[0]:Math.max(t0+0.05,at(nx[0],t0-0.8))):null;const cc=LBC[c||'r'];return {at:T,txt,bg:cc[0],fill:cc[1],until:u,size:txt.length>24?V(44,50):undefined};});}
+function mkTrend(o){const E=DUR+0.2;const bc=at(o.cardAt||'Masa sih')-0.1;if(o.thumb)THUMB={t:1.2,lines:o.thumb};
+ const ts=o.sec.map(s=>at(s.at,bc)-0.15);ts[0]=Math.max(ts[0],bc+1.0);const _ts=ts,c0=at(o.cta.at,bc)-0.15;
  sHook({t0:0,t1:bc,key:o.key,keyAt:at(o.keyWord||o.key.split(' ')[0].toLowerCase()),keySize:o.keySize||92,prop:o.hook,ps:o.ps||1.4,py:1150,bg:o.bg||'#3A1616',glow:o.glow||'#F2A541',
   particle:(t,i)=>`<circle r="16" fill="#fff" opacity=".6"/>`,surpriseAt:at(o.keyWord||'Masa'),extra:o.hookExtra});
  sCard({t0:bc,t1:ts[0],lines:o.card||o.thumb,yukAt:Math.min(ts[0]-0.6,bc+1.2),hold:t=>g('scale(.35)',o.hook(t))});
@@ -45,6 +45,9 @@ function mkTrend(o){const E=DUR+0.2;const bc=at(o.cardAt||'Masa sih')-0.1;
   else if(s.k==='myth'){sMyth({t0,t1,bubble:s.bubble,bubbleAt:t0+0.3,worryAt:t0+1,bw:760});}
   else if(s.k==='check'){sCheck({t0,t1,title:s.title||'Biar aman:',items:s.items.map(([x,w])=>[x,at(w,t0)]),hold:s.hold||(t=>g('scale(.35)',o.hook(t))),label:s.label||'JADI GINI',src:s.src});}
  });
- const c=o.cta;sCTAsub({t0:c0,t1:E,ln:c.l,ls:c.ls||c.l,rn:c.r,rs:c.rs||c.r,lp:c.lp,rp:c.rp,aAt:at(c.aw||'tim',c0),bAt:at(c.bw||'atau',c0)+0.3,vsAt:at(c.vw||'atau',c0),commentAt:at('Tulis',c0),subAt:at('subscribe',c0),lc:c.lc||'#E5383B',rc:c.rc||'#3BB273'});
+ const c=o.cta;if(c.end){sEnd({t0:c0,t1:E,qLines:c.q,commentAt:at(c.cw||'Jawab',c0),subAt:at('subscribe',c0),prop:c.prop||o.hook,bg:'#FFE7A3'});return;}sCTAsub({t0:c0,t1:E,ln:c.l,ls:c.ls||c.l,rn:c.r,rs:c.rs||c.r,lp:c.lp,rp:c.rp,aAt:typeof c.aw==='number'?c0+c.aw:at(c.aw||'tim',c0),bAt:typeof c.bw==='number'?c0+c.bw:at(c.bw||'atau',c0)+0.3,vsAt:typeof c.vw==='number'?c0+c.vw:at(c.vw||'atau',c0),commentAt:at(c.cw||'Tulis',c0),subAt:at('subscribe',c0),lc:c.lc||'#E5383B',rc:c.rc||'#3BB273'});
 }
 function emo(txt,s=1,bg='#fff',fg=OL){return label(txt,{size:70*s,bg,fill:fg});}
+
+// ikon cadangan: emoji di lingkaran bergaris (untuk benda yang belum punya gambar vektor)
+function ico(e,s=1,bg='#FFFFFF'){return g(`scale(${s})`,`<circle r="150" fill="${bg}" stroke="${OL}" stroke-width="10"/><text x="0" y="8" font-size="190" text-anchor="middle" dominant-baseline="central" font-family="Noto Color Emoji">${e}</text>`);}
