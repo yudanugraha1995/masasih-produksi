@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "TELUR KAMPUNG?", "hook": "🥚", "card": ["TELUR AYAM", "KAMPUNG LEBIH", "BERGIZI?"], "fx": [["Faktanya", "⚖️", "GIZI UTAMA HAMPIR SAMA", "b"], ["kecil", "🥚", "LEBIH KECIL PER BUTIR", "y"], ["pakan", "🌽", "BEDA KECIL DARI PAKAN", "g"]], "tipAt": "Biar hemat", "tipTitle": "Biar hemat & sehat:", "tips": [["Pilih yang segar", "segar"], ["Cangkang bersih", "cangkang"], ["Masak matang", "matang"]], "plot": ["🟠", "KUNING ORANYE = PAKAN, BUKAN GIZI!"], "q": ["TIM TELUR KAMPUNG", "ATAU TELUR BIASA?"], "src": "Sumber: USDA; Kementan RI."});

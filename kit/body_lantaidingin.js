@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "LANTAI DINGIN?", "hook": "🧊", "card": ["DUDUK DI", "LANTAI DINGIN", "BIKIN AMBEIEN?"], "fx": [["Faktanya", "🩸", "PEMBULUH DARAH MEMBENGKAK", "r"], ["mengejan", "🚽", "PEMICU: MENGEJAN & SEMBELIT", "y"], ["Dinginnya", "❄️", "LANTAI DINGIN BUKAN PENYEBAB", "g"]], "tips": [["Banyak sayur & buah", "sayur"], ["Minum air cukup", "minum"], ["Jangan nahan BAB", "nahan"]], "plot": ["📱", "DUDUK LAMA DI KLOSET SAMBIL MAIN HP!"], "q": ["PERNAH DILARANG", "DUDUK DI LANTAI?"], "src": "Sumber: NHS, Piles (haemorrhoids)."});

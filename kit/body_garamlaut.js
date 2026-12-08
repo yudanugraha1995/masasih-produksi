@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "GARAM LAUT?", "hook": "🧂", "card": ["GARAM LAUT", "LEBIH SEHAT", "DARI GARAM DAPUR?"], "fx": [["Faktanya", "⚖️", "SAMA-SAMA NATRIUM KLORIDA", "b"], ["Mineral", "🔬", "MINERAL TAMBAHAN SANGAT KECIL", "y"], ["jumlahnya", "🥄", "MAKS ±1 SENDOK TEH SEHARI", "g"]], "tipAt": "Kemenkes", "tipTitle": "Batas aman:", "tips": [["±1 sendok teh sehari", "sendok"]], "plot": ["🦋", "GARAM DAPUR ADA YODIUM CEGAH GONDOK!"], "q": ["KAMU PAKAI GARAM", "APA DI RUMAH?"], "src": "Sumber: Permenkes No. 30/2013; WHO."});

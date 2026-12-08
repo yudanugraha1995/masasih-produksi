@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "MICROWAVE?", "hook": "📡", "card": ["MAKANAN", "MICROWAVE", "RADIOAKTIF?"], "fx": [["Faktanya", "〰️", "GELOMBANG MIKRO GETARKAN AIR", "b"], ["bukan", "☢️", "BUKAN RADIASI PENGION", "g"], ["mati", "🔌", "MATI = GELOMBANG HILANG", "y"]], "tips": [["Aduk biar merata", "aduk"], ["Jangan nyala kosong", "kosong"]], "plot": ["🥡", "WADAH PLASTIK SEMBARANGAN!"], "q": ["TIM MICROWAVE", "ATAU TIM KOMPOR?"], "src": "Sumber: WHO; U.S. FDA, Microwave ovens."});

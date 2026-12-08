@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "BAWANG PUTIH MENTAH?", "hook": "🧄", "card": ["BAWANG PUTIH", "MENTAH TURUNIN", "DARAH TINGGI?"], "fx": [["Faktanya", "📉", "BISA SEDIKIT TURUNKAN TENSI", "g"], ["kecil", "💊", "NGGAK GANTIKAN OBAT DOKTER", "y"], ["kebanyakan", "😖", "KEBANYAKAN: PERUT PERIH", "r"]], "tips": [["Jadikan bumbu", "bumbu"], ["Kurangi garam", "garam"], ["Cek tensi rutin", "tensi"]], "plot": ["🩸", "BISA BENTROK OBAT PENGENCER DARAH!"], "q": ["KUAT MAKAN", "BAWANG PUTIH MENTAH?"], "src": "Sumber: Ried, Cochrane review (2016); NCCIH."});

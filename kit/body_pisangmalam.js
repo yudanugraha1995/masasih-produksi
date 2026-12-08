@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "PISANG MALAM?", "hook": "🍌", "card": ["MAKAN PISANG", "MALAM-MALAM", "BIKIN GEMUK?"], "fx": [["Faktanya", "⚖️", "YANG PENTING TOTAL KALORI", "g"], ["Satu", "🍌", "±100 KALORI SEBUAH", "y"], ["triptofan", "😴", "ADA TRIPTOFAN (BAHAN HORMON TIDUR)", "b"]], "tips": [["Satu buah cukup", "satu buah"], ["Tanpa cokelat & keju", "cokelat"], ["Jangan berlebihan", "secukupnya"]], "plot": ["🍤", "PISANG GORENG 2–3X KALORI!"], "q": ["TIM PISANG REBUS", "ATAU PISANG GORENG?"], "src": "Sumber: USDA FoodData Central."});

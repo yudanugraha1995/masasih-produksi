@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "LUKA + BUBUK KOPI?", "hook": "☕", "card": ["LUKA DITABURI", "BUBUK KOPI", "DARAH BERHENTI?"], "fx": [["Faktanya", "🚫", "KOPI NGGAK STERIL", "r"], ["infeksi", "🦠", "RISIKO INFEKSI & TETANUS", "r"]], "tipAt": "Cara", "tipTitle": "Cara yang benar:", "tips": [["Tekan kain bersih 10 menit", "tekan"], ["Cuci air mengalir", "cuci"], ["Tutup plester", "plester"]], "plot": ["🩹", "LUKA LEMBAP & TERTUTUP LEBIH CEPAT SEMBUH!"], "q": ["PERNAH DIOBATIN", "PAKAI BUBUK KOPI?"], "src": "Sumber: NHS, Cuts and grazes."});

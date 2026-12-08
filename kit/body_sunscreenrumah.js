@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "SUNSCREEN DI RUMAH?", "hook": "🧴", "card": ["DI DALAM RUMAH", "NGGAK PERLU", "SUNSCREEN?"], "fx": [["Faktanya", "☀️", "ADA 2 SINAR: UVA & UVB", "y"], ["UVB", "🪟", "UVB TERTAHAN KACA", "b"], ["UVA", "👵", "UVA TEMBUS KACA → KERIPUT", "r"]], "tips": [["Dekat jendela? Pakai", "jendela"], ["Lama di mobil? Pakai", "mobil"]], "plot": ["🚚", "WAJAH SOPIR TRUK MENUA SEBELAH!"], "q": ["KAMU PAKAI SUNSCREEN", "TIAP HARI NGGAK?"], "src": "Sumber: Gordon & Brieva, NEJM (2012); Skin Cancer Foundation."});

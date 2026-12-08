@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "MADU NGGAK BASI?", "hook": "🍯", "card": ["MADU ASLI", "NGGAK BISA", "BASI?"], "factAt": "Ternyata", "fx": [["Ternyata", "✅", "TERNYATA BENER!", "g"], ["kadar", "💧", "KADAR AIR RENDAH & ASAM", "b"], ["Arkeolog", "🏺", "MADU RIBUAN TAHUN DI MAKAM MESIR", "y"]], "tipAt": "Biar awet", "tipTitle": "Biar awet:", "tips": [["Wadah tertutup rapat", "rapat"]], "plot": ["👶", "JANGAN KASIH MADU KE BAYI < 1 TAHUN!"], "q": ["SUKA MADU", "BUAT CAMPURAN APA?"], "src": "Sumber: Smithsonian; CDC, Infant botulism."});

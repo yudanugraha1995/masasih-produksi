@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "BOTOL KEPANASAN?", "hook": "🚗", "card": ["AIR BOTOL", "KEPANASAN DI MOBIL", "JADI RACUN?"], "fx": [["Faktanya", "🌡️", "PANAS: SEDIKIT ZAT PINDAH", "y"], ["penelitian", "📊", "MASIH DI BAWAH BATAS AMAN", "g"]], "tipAt": "Tetap", "tipTitle": "Lebih baik:", "tips": [["Simpan di tempat sejuk", "sejuk"], ["Hindari sinar matahari", "matahari"]], "plot": ["🦠", "BOTOL DIISI ULANG TANPA DICUCI = SARANG BAKTERI!"], "q": ["SUKA ISI ULANG", "BOTOL BEKAS?"], "src": "Sumber: Westerhoff dkk., Water Research (2008); BPOM."});

@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "TEH HIJAU?", "hook": "🍵", "card": ["MINUM", "TEH HIJAU", "BIKIN KURUS?"], "fx": [["Faktanya", "🔥", "KATEKIN & KAFEIN BAKAR ENERGI", "b"], ["kecil", "🤏", "EFEKNYA KECIL BANGET", "y"], ["pengganti", "🥤", "BAGUS GANTI MINUMAN MANIS", "g"]], "tips": [["Tanpa atau sedikit gula", "gula"], ["Jangan kebanyakan", "kebanyakan"]], "plot": ["🍬", "TEH HIJAU KEMASAN: 2–3 SENDOK GULA!"], "q": ["TIM TEH HIJAU", "ATAU TEH MANIS?"], "src": "Sumber: Jurgens dkk., Cochrane review (2012)."});

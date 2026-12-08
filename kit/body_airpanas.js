@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "MANDI AIR PANAS?", "hook": "🛁", "card": ["MANDI AIR PANAS", "TIAP HARI?", "KULIT KERING?"], "fx": [["Faktanya", "🔥", "MINYAK ALAMI KULIT TERKIKIS", "r"], ["kering", "🌵", "KULIT KERING & GATAL", "y"], ["hangat", "♨️", "AIR HANGAT LEBIH AMAN", "g"]], "tips": [["Mandi 5–10 menit", "lima"], ["Sabun lembut", "sabun"], ["Pakai pelembap", "pelembap"]], "plot": ["🧺", "GOSOK HANDUK KERAS-KERAS!"], "q": ["TIM AIR PANAS", "ATAU AIR DINGIN?"], "src": "Sumber: American Academy of Dermatology."});

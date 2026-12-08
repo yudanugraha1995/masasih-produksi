@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "GIGIT ES BATU?", "hook": "🧊", "card": ["SUKA GIGIT", "ES BATU", "GIGI RETAK?"], "factAt": "Ternyata", "fx": [["Ternyata", "✅", "TERNYATA BISA!", "r"], ["email", "🦷", "EMAIL RETAK, TAMBALAN LEPAS", "r"], ["Retakan", "🔍", "RETAK KECIL BISA MELEBAR", "y"]], "tips": [["Isap, jangan dikunyah", "isap"], ["Ganti es serut", "serut"]], "plot": ["🩸", "NGIDAM ES TERUS = TANDA KURANG ZAT BESI!"], "q": ["KAMU TUKANG", "NGUNYAH ES?"], "src": "Sumber: American Dental Association; Mayo Clinic (pagofagia)."});

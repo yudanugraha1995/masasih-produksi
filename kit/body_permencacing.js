@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "PERMEN = CACINGAN?", "hook": "🍬", "card": ["KEBANYAKAN", "MAKAN PERMEN", "BIKIN CACINGAN?"], "fx": [["Faktanya", "🥚", "DARI TELUR CACING TERTELAN", "r"], ["Permen", "🍬", "PERMEN NGGAK ADA CACINGNYA", "g"], ["gigi", "🦷", "PERMEN BIKIN GIGI BERLUBANG", "y"]], "tips": [["Cuci tangan pakai sabun", "cuci"], ["Potong kuku", "kuku"], ["Minum obat cacing", "obat"]], "plot": ["🦶", "LARVA CACING TAMBANG MASUK LEWAT KULIT KAKI!"], "q": ["DULU SERING DILARANG", "MAKAN PERMEN?"], "src": "Sumber: WHO, Soil-transmitted helminth infections."});

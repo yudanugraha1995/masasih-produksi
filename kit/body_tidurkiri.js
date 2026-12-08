@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "TIDUR MIRING KIRI?", "hook": "🛏️", "card": ["TIDUR MIRING", "KE KIRI", "LEBIH SEHAT?"], "fx": [["Faktanya", "🔥", "KURANGI GEJALA ASAM LAMBUNG", "g"], ["hamil", "🤰", "IBU HAMIL DISARANKAN MIRING KIRI", "b"]], "tipAt": "Buat orang", "tipTitle": "Intinya:", "tips": [["Pilih yang nyaman", "nyaman"], ["Yang bikin nyenyak", "nyenyak"]], "plot": ["😪", "TELENTANG BIKIN NGOROK MAKIN KERAS!"], "q": ["TIM MIRING, TELENTANG,", "ATAU TENGKURAP?"], "src": "Sumber: Sleep Foundation; ACOG."});

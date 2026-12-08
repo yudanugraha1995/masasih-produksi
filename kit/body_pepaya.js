@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "KEBANYAKAN PEPAYA?", "hook": "🧡", "card": ["KEBANYAKAN", "MAKAN PEPAYA", "KULIT KUNING?"], "factAt": "Ternyata", "fx": [["Ternyata", "✅", "TERNYATA BISA! KAROTENEMIA", "g"], ["beta", "🥕", "BETA KAROTEN NUMPUK DI KULIT", "y"], ["Kabar", "😌", "NGGAK BAHAYA, BISA HILANG", "b"]], "tips": [["Buah & sayur beragam", "beragam"], ["Variasikan warnanya", "warnanya"]], "plot": ["👁️", "PUTIH MATA KUNING = CEK HATI!"], "q": ["TIM PEPAYA", "ATAU TIM MANGGA?"], "src": "Sumber: DermNet, Carotenaemia."});

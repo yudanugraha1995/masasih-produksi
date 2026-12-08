@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "MAKAN KUACI?", "hook": "🌻", "card": ["MAKAN KUACI", "BIKIN RADANG", "TENGGOROKAN?"], "fx": [["Faktanya", "🦠", "RADANG PALING SERING DARI VIRUS", "b"], ["asin", "🧂", "ASIN, KERING, KULIT TAJAM", "y"], ["vitamin", "💪", "ADA VITAMIN E & LEMAK BAIK", "g"]], "tips": [["Secukupnya", "secukupnya"], ["Pilih rendah garam", "rendah"], ["Banyak minum air", "minum"]], "plot": ["🦷", "BUKA KULIT PAKAI GIGI = GIGI TERKIKIS!"], "q": ["BISA HABIS", "BERAPA BUNGKUS?"], "src": "Sumber: NHS, Sore throat; USDA."});

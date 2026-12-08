@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "BAYAM DIPANASKAN?", "hook": "🥬", "card": ["SAYUR BAYAM", "DIPANASKAN ULANG", "JADI RACUN?"], "fx": [["Faktanya", "🧪", "BAYAM MENGANDUNG NITRAT", "b"], ["bakteri", "🦠", "SUHU RUANG LAMA → NITRIT", "r"], ["kulkas", "🧊", "SIMPAN KULKAS, PANASKAN SEKALI", "g"]], "tips": [["Masak secukupnya", "secukupnya"], ["Habiskan hari itu", "habiskan"]], "plot": ["👶", "BAYI PALING RENTAN NITRIT!"], "q": ["SERING SIMPAN BAYAM", "BUAT BESOK?"], "src": "Sumber: EFSA, Nitrate in vegetables; BfR."});

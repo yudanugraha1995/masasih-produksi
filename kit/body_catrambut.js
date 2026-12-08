@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "RAMBUT DICAT?", "hook": "🎨", "card": ["RAMBUT DICAT", "BIKIN", "BOTAK?"], "fx": [["Faktanya", "💇", "KERJA DI BATANG, BUKAN AKAR", "g"], ["folikel", "🌱", "FOLIKEL NGGAK MATI", "b"], ["kimianya", "⚗️", "RAMBUT BISA KERING & RAPUH", "y"]], "tips": [["Kasih jeda", "jeda"], ["Pakai kondisioner", "kondisioner"], ["Tes alergi dulu", "alergi"]], "plot": ["😰", "STRES, KURANG ZAT BESI, DIIKAT KENCANG!"], "q": ["PERNAH NGECAT", "RAMBUT WARNA APA?"], "src": "Sumber: American Academy of Dermatology, Hair loss."});

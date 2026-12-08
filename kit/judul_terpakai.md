@@ -220,3 +220,45 @@ Update tiap produksi. Sumber: naskah/judul_caption_*.md + post YT channel Masa S
 - 2026-11-23 | cabai | Harga Cabai Naik Gila-gilaan, Akhirnya Aku Tanam Sendiri 🌶️ Ujungnya Malah Begini!
 - 2026-11-23 | pungutkucing | Ada Kucing Kelaparan di Depan Rumah, Aku Pungut 🐱 Ternyata Masalahnya Baru Mulai!
 - 2026-11-23 | jualesteh | Uang Jajan Habis di Tengah Bulan, Aku Jualan Es Teh 🧋 Endingnya Bikin Kaget!
+
+## Batch 40 (7–8 Des, sistem lama + plot twist akhir, audio user, jadwal Repliz)
+- 2026-12 | airpanas | Mandi Air Panas Tiap Hari? 🛁 Masa Sih Bikin Kulit Kering?
+- 2026-12 | pisangmalam | Makan Pisang Malam-malam? 🍌 Masa Sih Bikin Gemuk?
+- 2026-12 | lantaidingin | Duduk di Lantai Dingin? 🧊 Masa Sih Bikin Ambeien?
+- 2026-12 | minummakan | Minum Air Pas Makan? 🥤 Masa Sih Bikin Perut Buncit?
+- 2026-12 | eshaid | Minum Es Pas Haid? 🧊 Masa Sih Bikin Darah Beku?
+- 2026-12 | keramashaid | Keramas Pas Haid? 🚿 Masa Sih Nggak Boleh?
+- 2026-12 | berenangmakan | Berenang Habis Makan? 🏊 Masa Sih Bikin Kram?
+- 2026-12 | mandimakan | Mandi Habis Makan? 🛀 Masa Sih Bikin Perut Sakit?
+- 2026-12 | pepaya | Kebanyakan Makan Pepaya? 🧡 Masa Sih Bikin Kulit Kuning?
+- 2026-12 | microwave | Makanan dari Microwave? 📡 Masa Sih Jadi Radioaktif?
+- 2026-12 | sunscreenrumah | Di Dalam Rumah Nggak Perlu Sunscreen? 🧴 Masa Sih?
+- 2026-12 | catrambut | Rambut Dicat? 🎨 Masa Sih Bikin Botak?
+- 2026-12 | tidurkiri | Tidur Miring ke Kiri? 🛏️ Masa Sih Lebih Sehat?
+- 2026-12 | telurmentah | Makan Telur Mentah? 🥚 Masa Sih Bikin Kuat?
+- 2026-12 | airkelapa | Keracunan Minum Air Kelapa? 🥥 Masa Sih Bisa Netralkan Racun?
+- 2026-12 | bawangtensi | Bawang Putih Mentah? 🧄 Masa Sih Turunin Darah Tinggi?
+- 2026-12 | garamlaut | Garam Laut Lebih Sehat? 🧂 Masa Sih?
+- 2026-12 | tehhijau | Minum Teh Hijau? 🍵 Masa Sih Bikin Kurus?
+- 2026-12 | airespori | Cuci Muka Pakai Air Es? 🧊 Masa Sih Bikin Pori Mengecil?
+- 2026-12 | kuaci | Makan Kuaci? 🌻 Masa Sih Bikin Radang Tenggorokan?
+- 2026-12 | nasimie | Makan Nasi Pakai Mie? 🍜 Masa Sih Bikin Diabetes?
+- 2026-12 | bayamulang | Sayur Bayam Dipanaskan Ulang? 🥬 Masa Sih Jadi Racun?
+- 2026-12 | obatsusu | Minum Obat Pakai Susu? 💊 Masa Sih Lebih Aman?
+- 2026-12 | lukakopi | Luka Ditaburi Bubuk Kopi? ☕ Masa Sih Darahnya Berhenti?
+- 2026-12 | sakitmata | Lihat Orang Sakit Mata? 👁️ Masa Sih Bisa Ketularan?
+- 2026-12 | permencacing | Kebanyakan Makan Permen? 🍬 Masa Sih Bikin Cacingan?
+- 2026-12 | bantalbisul | Duduk di Atas Bantal? 🛋️ Masa Sih Bikin Bisulan?
+- 2026-12 | tahilalat | Tahi Lalat Dicabut? 🔍 Masa Sih Jadi Kanker?
+- 2026-12 | bautangan | Bayi Sering Digendong? 👶 Masa Sih Jadi Bau Tangan?
+- 2026-12 | pisanggigi | Gosok Gigi Pakai Kulit Pisang? 🍌 Masa Sih Bikin Putih?
+- 2026-12 | cukaapel | Minum Cuka Apel? 🍎 Masa Sih Bikin Kurus?
+- 2026-12 | tempeasamurat | Makan Tempe Tahu? 🫘 Masa Sih Bikin Asam Urat Kambuh?
+- 2026-12 | koran | Gorengan Dibungkus Koran? 📰 Masa Sih Aman?
+- 2026-12 | telurkampung | Telur Ayam Kampung? 🥚 Masa Sih Lebih Bergizi?
+- 2026-12 | madu | Madu Asli Nggak Bisa Basi? 🍯 Masa Sih?
+- 2026-12 | gigitesbatu | Suka Gigit Es Batu? 🧊 Masa Sih Bikin Gigi Retak?
+- 2026-12 | kucingmandul | Pelihara Kucing? 🐈 Masa Sih Bikin Mandul?
+- 2026-12 | tidursore | Tidur Sore Menjelang Magrib? 🌇 Masa Sih Bikin Linglung?
+- 2026-12 | ngiler | Ngiler Pas Tidur? 😴 Masa Sih Tanda Tidur Nyenyak?
+- 2026-12 | botolpanas | Air Botol Kepanasan di Mobil? 🚗 Masa Sih Jadi Racun?

@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "DUDUK DI BANTAL?", "hook": "🛋️", "card": ["DUDUK DI", "ATAS BANTAL", "BIKIN BISULAN?"], "fx": [["Faktanya", "🦠", "BISUL = INFEKSI STAPHYLOCOCCUS", "r"], ["Pemicunya", "💦", "KOTOR, KERINGAT, GESEKAN", "y"], ["bukan", "🙅", "BANTAL BUKAN PENYEBAB", "g"]], "tips": [["Mandi teratur", "mandi"], ["Ganti baju basah", "ganti"], ["Jangan pencet bisul", "pencet"]], "plot": ["🛏️", "SARUNG BANTAL JARANG DICUCI = SARANG BAKTERI!"], "q": ["DULU DIMARAHIN", "DUDUK DI BANTAL?"], "src": "Sumber: NHS, Boils and carbuncles."});

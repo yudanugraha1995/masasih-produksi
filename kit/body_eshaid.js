@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "ES PAS HAID?", "hook": "🧊", "card": ["MINUM ES", "PAS HAID", "DARAH BEKU?"], "fx": [["Faktanya", "🚫", "ES NGGAK BEKUKAN DARAH HAID", "g"], ["menyesuaikan", "🌡️", "LANGSUNG JADI ±37°C", "b"], ["Gumpalan", "🩸", "GUMPALAN KECIL ITU NORMAL", "y"]], "tipAt": "Biar nyaman", "tipTitle": "Biar nyaman:", "tips": [["Cukup istirahat", "istirahat"], ["Kompres hangat", "kompres"]], "plot": ["⚠️", "GUMPALAN SEBESAR KOIN + DARAH BANYAK → KE DOKTER!"], "q": ["PERNAH DILARANG", "MINUM ES PAS HAID?"], "src": "Sumber: NHS, Heavy periods; ACOG."});

@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "AIR KELAPA?", "hook": "🥥", "card": ["KERACUNAN", "MINUM AIR KELAPA", "NETRALKAN RACUN?"], "fx": [["Faktanya", "🚫", "NGGAK BISA NETRALKAN RACUN", "r"], ["elektrolit", "💧", "ADA ELEKTROLIT & KALIUM", "b"]], "tipAt": "keracunan makanan", "tipTitle": "Ingat:", "tips": [["Keracunan makanan berat", "berat"], ["Bahan kimia", "kimia"], ["Gigitan berbisa", "berbisa"]], "plot": ["🫘", "PENYAKIT GINJAL HATI-HATI!"], "q": ["KAMU SUKA", "AIR KELAPA MUDA?"], "src": "Sumber: Kemenkes RI; National Kidney Foundation."});

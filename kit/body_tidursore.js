@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "TIDUR SORE?", "hook": "🌇", "card": ["TIDUR SORE", "MENJELANG MAGRIB", "BIKIN LINGLUNG?"], "factAt": "Ada", "fx": [["Ada", "✅", "ADA BENARNYA!", "y"], ["tidur dalam", "🌀", "MASUK TAHAP TIDUR DALAM", "b"], ["sleep", "😵", "SLEEP INERTIA: LINGLUNG", "r"]], "tips": [["Tidur 20–30 menit", "dua puluh"], ["Sebelum jam 3 sore", "tiga sore"]], "plot": ["🚗", "LINGLUNG BISA 30 MENIT, JANGAN NYETIR!"], "q": ["KAMU SERING", "KETIDURAN SORE?"], "src": "Sumber: Sleep Foundation, Sleep inertia."});

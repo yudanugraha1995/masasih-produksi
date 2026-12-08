@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "BUNGKUS KORAN?", "keyWord": "dibungkus", "hook": "📰", "card": ["GORENGAN", "DIBUNGKUS KORAN", "AMAN?"], "fx": [["Faktanya", "🖋️", "TINTA KORAN ADA TIMBAL", "r"], ["panas", "🍤", "PANAS & MINYAK BIKIN PINDAH", "y"], ["menumpuk", "⚠️", "SERING = MENUMPUK DI TUBUH", "r"]], "tips": [["Kertas khusus makanan", "kertas"], ["Bawa wadah sendiri", "wadah"]], "plot": ["🛍️", "KRESEK HITAM JUGA DILARANG BPOM!"], "q": ["SERING BELI GORENGAN", "DIBUNGKUS APA?"], "src": "Sumber: BPOM RI."});

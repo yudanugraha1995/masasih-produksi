@@ -120,3 +120,45 @@ Ulat gigi Short tayang 15 Nov 07:02 WIB (K3UA1e9xfX8). Dijadwal ulang: makanmala
 - cabai: Harga Cabai Naik Gila-gilaan, Akhirnya Aku Tanam Sendiri 🌶️ Ujungnya Malah Begini!
 - pungutkucing: Ada Kucing Kelaparan di Depan Rumah, Aku Pungut 🐱 Ternyata Masalahnya Baru Mulai!
 - jualesteh: Uang Jajan Habis di Tengah Bulan, Aku Jualan Es Teh 🧋 Endingnya Bikin Kaget!
+
+## Batch 40 (7–8 Des)
+- airpanas: Mandi Air Panas Tiap Hari
+- pisangmalam: Makan Pisang Malam-malam
+- lantaidingin: Duduk di Lantai Dingin
+- minummakan: Minum Air Pas Makan
+- eshaid: Minum Es Pas Haid
+- keramashaid: Keramas Pas Haid
+- berenangmakan: Berenang Habis Makan
+- mandimakan: Mandi Habis Makan
+- pepaya: Kebanyakan Makan Pepaya
+- microwave: Makanan dari Microwave
+- sunscreenrumah: Di Dalam Rumah Nggak Perlu Sunscreen
+- catrambut: Rambut Dicat
+- tidurkiri: Tidur Miring ke Kiri
+- telurmentah: Makan Telur Mentah
+- airkelapa: Keracunan Minum Air Kelapa
+- bawangtensi: Bawang Putih Mentah
+- garamlaut: Garam Laut Lebih Sehat
+- tehhijau: Minum Teh Hijau
+- airespori: Cuci Muka Pakai Air Es
+- kuaci: Makan Kuaci
+- nasimie: Makan Nasi Pakai Mie
+- bayamulang: Sayur Bayam Dipanaskan Ulang
+- obatsusu: Minum Obat Pakai Susu
+- lukakopi: Luka Ditaburi Bubuk Kopi
+- sakitmata: Lihat Orang Sakit Mata
+- permencacing: Kebanyakan Makan Permen
+- bantalbisul: Duduk di Atas Bantal
+- tahilalat: Tahi Lalat Dicabut
+- bautangan: Bayi Sering Digendong
+- pisanggigi: Gosok Gigi Pakai Kulit Pisang
+- cukaapel: Minum Cuka Apel
+- tempeasamurat: Makan Tempe Tahu
+- koran: Gorengan Dibungkus Koran
+- telurkampung: Telur Ayam Kampung
+- madu: Madu Asli Nggak Bisa Basi
+- gigitesbatu: Suka Gigit Es Batu
+- kucingmandul: Pelihara Kucing
+- tidursore: Tidur Sore Menjelang Magrib
+- ngiler: Ngiler Pas Tidur
+- botolpanas: Air Botol Kepanasan di Mobil

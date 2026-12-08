@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "NGILER PAS TIDUR?", "hook": "😴", "card": ["NGILER", "PAS TIDUR", "TANDA NYENYAK?"], "fx": [["Faktanya", "👄", "MULUT TERBUKA SAAT TIDUR", "b"], ["miring", "🛏️", "MIRING / TENGKURAP", "y"], ["bukan tanda", "🙅", "BUKAN TANDA TIDUR BAGUS", "g"]], "tipAt": "Biar nggak", "tipTitle": "Biar nggak ngiler:", "tips": [["Coba tidur telentang", "telentang"], ["Jaga hidung lega", "hidung"]], "plot": ["🤧", "HIDUNG TERSUMBAT ALERGI DEBU BANTAL!"], "q": ["PERNAH BANGUN", "BANTAL BASAH?"], "src": "Sumber: Sleep Foundation."});

@@ -63,3 +63,6 @@
 - cabai: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356890/masasih/cabai.mp4
 - pungutkucing: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356892/masasih/pungutkucing.mp4
 - jualesteh: https://res.cloudinary.com/u5zqiuc2/video/upload/v1795356895/masasih/jualesteh.mp4
+- airpanas: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705302/masasih/airpanas.mp4
+- airkelapa: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705305/masasih/airkelapa.mp4
+- tahilalat: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796705307/masasih/tahilalat.mp4

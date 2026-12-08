@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "KERAMAS PAS HAID?", "hook": "🚿", "card": ["KERAMAS", "PAS HAID", "NGGAK BOLEH?"], "fx": [["Faktanya", "🙅", "NGGAK ADA HUBUNGANNYA", "g"], ["segar", "✨", "MALAH LEBIH SEGAR & BERSIH", "y"], ["hangat", "♨️", "AIR HANGAT REDAKAN PEGAL", "b"]], "tipAt": "Biar nyaman", "tipTitle": "Biar nyaman:", "tips": [["Pakai air hangat", "air hangat"], ["Keringkan rambut", "keringkan"]], "plot": ["🩹", "GANTI PEMBALUT TIAP 4–6 JAM!"], "q": ["PERNAH DILARANG", "KERAMAS PAS HAID?"], "src": "Sumber: NHS, Periods."});

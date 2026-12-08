@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "NASI PAKAI MIE?", "hook": "🍜", "card": ["MAKAN NASI", "PAKAI MIE", "BIKIN DIABETES?"], "fx": [["Faktanya", "🍚", "SEKALI-SEKALI NGGAK LANGSUNG DIABETES", "g"], ["karbohidrat", "📈", "KARBO DOBEL, GULA DARAH NAIK", "r"], ["kebiasaan", "⚠️", "TIAP HARI → RISIKO NAIK", "y"]], "tips": [["Pilih salah satu", "salah satu"], ["Tambah sayur", "sayur"], ["Tambah protein", "protein"]], "plot": ["🥩", "KENYANG LAMA = PROTEIN & SERAT!"], "q": ["TIM NASI", "PAKAI MIE JUGA?"], "src": "Sumber: Kemenkes RI, Isi Piringku; WHO."});

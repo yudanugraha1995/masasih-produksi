@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "SAKIT MATA MENULAR?", "hook": "👁️", "card": ["LIHAT ORANG", "SAKIT MATA", "BISA KETULARAN?"], "fx": [["Faktanya", "🙅", "NGGAK MENULAR LEWAT TATAPAN", "g"], ["kontak", "🤚", "MENULAR LEWAT TANGAN", "r"], ["handuk", "🛏️", "HANDUK, BANTAL, TETES MATA", "y"]], "tips": [["Rajin cuci tangan", "cuci"], ["Jangan ngucek mata", "ngucek"], ["Jangan pinjam barang", "pinjam"]], "plot": ["🕶️", "KACAMATA HITAM KARENA SILAU!"], "q": ["PERNAH TAKUT", "NATAP ORANG SAKIT MATA?"], "src": "Sumber: CDC, Conjunctivitis."});

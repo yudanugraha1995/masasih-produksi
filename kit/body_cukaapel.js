@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "CUKA APEL?", "hook": "🍎", "card": ["MINUM", "CUKA APEL", "BIKIN KURUS?"], "fx": [["Faktanya", "📊", "BANTU KENYANG & GULA DARAH (KECIL)", "b"], ["berat", "⚖️", "BUKAN OBAT AJAIB", "y"], ["asam", "🦷", "ASAM: KIKIS EMAIL GIGI", "r"]], "tips": [["Encerkan dulu", "encerkan"], ["Pakai sedotan", "sedotan"], ["Jaga pola makan", "pola"]], "plot": ["💊", "TABLET CUKA APEL NYANGKUT DI KERONGKONGAN!"], "q": ["PERNAH COBA", "DIET CUKA APEL?"], "src": "Sumber: Hill dkk., J Am Diet Assoc (2005); Mayo Clinic."});

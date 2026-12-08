@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "KUCING BIKIN MANDUL?", "hook": "🐈", "card": ["PELIHARA", "KUCING", "BIKIN MANDUL?"], "factAt": "Anggapan", "fx": [["Anggapan", "🦠", "ASAL MITOS: TOXOPLASMA", "b"], ["Faktanya", "🙅", "NGGAK TERBUKTI BIKIN MANDUL", "g"], ["hamil", "🤰", "WASPADA INFEKSI SAAT HAMIL", "r"]], "tips": [["Pakai sarung tangan", "sarung"], ["Cuci tangan", "cuci"], ["Ibu hamil jangan bersihkan", "hamil"]], "plot": ["🥩", "PALING SERING DARI DAGING SETENGAH MATANG!"], "q": ["KAMU TIM", "KUCING DI RUMAH?"], "src": "Sumber: CDC, Toxoplasmosis."});

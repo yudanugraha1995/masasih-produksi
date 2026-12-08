@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "TELUR MENTAH?", "hook": "🥚", "card": ["MAKAN", "TELUR MENTAH", "BIKIN KUAT?"], "fx": [["Faktanya", "🍳", "TELUR MATANG LEBIH MUDAH DISERAP", "g"], ["sembilan", "📊", "MATANG ±90% VS MENTAH ±50%", "y"], ["Salmonella", "🦠", "RISIKO SALMONELLA", "r"]], "tips": [["Masak sampai matang", "matang"]], "plot": ["🧬", "AVIDIN HAMBAT BIOTIN!"], "q": ["TIM SETENGAH MATANG", "ATAU MATANG?"], "src": "Sumber: Evenepoel dkk., J Nutr (1998)."});

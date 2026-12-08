@@ -1,0 +1,2 @@
+// NEWFX B21FX CLASSICFX
+mkClassic({"key": "BERENANG HABIS MAKAN?", "hook": "🏊", "card": ["BERENANG", "HABIS MAKAN", "BIKIN KRAM?"], "fx": [["Faktanya", "📚", "BELUM ADA BUKTI KUAT", "g"], ["Palang", "⛑️", "ATURAN 1 JAM = MITOS", "y"], ["begah", "🍱", "PALING CUMA BEGAH", "b"]], "tips": [["Istirahat sebentar", "istirahat"], ["Berenang santai dulu", "santai"]], "plot": ["🧒", "BERENANG SENDIRIAN TANPA PENGAWASAN!"], "q": ["PERNAH DISURUH", "NUNGGU SEJAM?"], "src": "Sumber: American Red Cross Scientific Advisory Council."});
