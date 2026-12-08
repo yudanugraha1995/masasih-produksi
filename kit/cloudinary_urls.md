@@ -70,3 +70,7 @@
 - pisangmalam: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711063/masasih/pisangmalam.mp4
 - lantaidingin: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711065/masasih/lantaidingin.mp4
 - minummakan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711067/masasih/minummakan.mp4
+- eshaid: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711692/masasih/eshaid.mp4
+- keramashaid: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711694/masasih/keramashaid.mp4
+- berenangmakan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711696/masasih/berenangmakan.mp4
+- mandimakan: https://res.cloudinary.com/u5zqiuc2/video/upload/v1796711698/masasih/mandimakan.mp4
